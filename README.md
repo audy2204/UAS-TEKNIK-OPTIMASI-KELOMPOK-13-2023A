@@ -1,7 +1,9 @@
 # Optimasi Penugasan Armada dan Penjadwalan Baterai EV
 
 **UAS Take-Home Case Study — Teknik Optimasi (Semester Gasal 2026/2027)**
-**Kelompok 13** · Data Tahap 2: `Data_4` (Baterai_4) · **Skenario 4: pengetatan ambang batas aman kapasitas menjadi 75%**
+
+**Kelompok 13** · Data Tahap 2: `Data_4` (Baterai_4) · 
+**Skenario 4: pengetatan ambang batas aman kapasitas menjadi 75%**
 
 ## Deskripsi
 Sebuah perusahaan logistik mengoperasikan empat paket baterai kendaraan listrik dengan tingkat penuaan berbeda. Proyek ini menyelesaikan dua masalah optimasi secara berurutan:
